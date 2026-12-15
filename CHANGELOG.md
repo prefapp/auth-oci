@@ -2,6 +2,13 @@
 
 <<<<<<< HEAD
 =======
+## [1.3.1](https://github.com/prefapp/auth-oci/compare/v1.3.0...v1.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* validate release-please pipeline ([#36](https://github.com/prefapp/auth-oci/issues/36)) ([3bef0ae](https://github.com/prefapp/auth-oci/commit/3bef0ae05b1d907ba45b091d5164d390d0cf0c47))
+
 ## [1.3.0](https://github.com/prefapp/auth-oci/compare/v1.2.1...v1.3.0) (2026-04-17)
 
 
