@@ -129,19 +129,6 @@ base_paths:
   charts: "charts"
 ```
 
-## Releasing
-
-Releases are fully automated. Do not create, move or delete tags by hand: an organization ruleset only allows the Firestartr GitHub Apps to do so.
-
-1. Merge changes into `main` using [Conventional Commits](https://www.conventionalcommits.org/) (`fix:` patch, `feat:` minor, `feat!:` major).
-2. `release-please` opens or updates a release PR with the changelog and the new version.
-3. Merging the release PR creates the `vX.Y.Z` tag and the GitHub release, authenticated as a GitHub App.
-4. The new tag triggers the `GoReleaser` workflow, which builds the binary and uploads it to the release.
-
-If step 4 fails, run the `GoReleaser` workflow manually with the existing tag (e.g. `v1.3.0`). To fix a published version, release a new one.
-
-The `release-please` workflow is managed by Firestartr; do not edit it here.
-
 ## Notes
 - **AWS and Azure Authentication**: These strategies use OIDC tokens. Ensure your environment is properly configured for AWS or Azure credentials.
 - **DockerHub, GHCR, and Generic Authentication**: For these, you will need to provide a username and password either through the command line or the YAML configuration files.
