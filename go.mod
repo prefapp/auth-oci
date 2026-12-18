@@ -2,8 +2,6 @@ module auth-oci
 
 go 1.26.0
 
-toolchain go1.27.5
-
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.17.0
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.8.1
