@@ -2,6 +2,13 @@
 
 <<<<<<< HEAD
 =======
+## [1.3.2](https://github.com/prefapp/auth-oci/compare/v1.3.1...v1.3.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* upgrade vulnerable dependencies and Go toolchain ([#40](https://github.com/prefapp/auth-oci/issues/40)) ([2e4055c](https://github.com/prefapp/auth-oci/commit/2e4055c4df25a9b3791feed1105fb71aef2d4bc4))
+
 ## [1.3.1](https://github.com/prefapp/auth-oci/compare/v1.3.0...v1.3.1) (2026-12-15)
 
 
